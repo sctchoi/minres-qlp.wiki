@@ -8,20 +8,25 @@ How to install Octave on Mac OS X?
 * Install Xcode command line tools via XCode -> Preferences -> Download     
 * Install MacPorts from:  http://www.macports.org/install.php
 
-*To install Octave, run: 
-{{{
+**To install Octave, run:**
+
+```shell
 sudo port install octave-devel +atlas+docs
-}}}
-  # If it failed to install the package xorg-bigreqsproto, do the following:
+```
+
+* If it failed to install the package xorg-bigreqsproto, do the following:
     * Install X11 for Mac OS X from:  http://xquartz.macosforge.org/landing/
     * Install Java JRE v7.0 Update 11
-  # For any dependent package ("FAILED_PACKAGE" below) still failing to be installed,  run the following command to install it manually:  
-{{{
+* For any dependent package (`FAILED_PACKAGE` below) still failing to be installed,  run the following command to install it manually:
+
+```shell
 sudo port install FAILED_PACKAGE
-}}}
-  Or try:
-{{{
+```
+
+* Or try:
+
+```shell
 sudo port clean FAILED_PACKAGE -f
 sudo port install octave-devel +atlas+docs
-}}}
+```
  
